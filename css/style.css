@@ -685,43 +685,88 @@ color: #ffffff;
 
 }
 
-/* portfolio section*/
-
-.portfolio .container{
-    padding-bottom: 40px;
-
-}
-
-.portfolio .portfolio-heading{
-    flex:  0 0 100%;
-    max-width: 100%;
-    margin-bottom: 40px;
-}
-
-.portfolio .portfolio-heading h2{
-    color:  var(--text-black-900);
-    font-weight: 500;
-}
-
-.portfolio .portfolio-item{
-    flex:  0 0 33.33%;
-    max-width: 33.33%;
+.portfolio .portfolio-item {
+    flex: 0 0 50%;
+    max-width: 50%;
     margin-bottom: 30px;
-
 }
 
-.portfolio .portfolio-item-inner{
-    bottom: 6px solid var(--bg-black-100);
-    border-radius: 10px;
-    overflow: hidden;
-    cursor: pointer;
+.portfolio-content {
+    padding: 20px;
 }
 
-.portfolio .portfolio-item-inner .portfolio-img img{
-    widows: 100%;
-    display: block;
-    height: 280px;
+.portfolio-content h4 {
+    margin: 10px 0;
+    font-size: 18px;
 }
+
+.portfolio-content .company {
+    font-size: 14px;
+    color: #025f50;
+    font-weight: 600;
+}
+
+.portfolio-content p {
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.portfolio-content .desc {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .portfolio .portfolio-item {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+
+
+/* ================= PROJECT SECTION DARK MODE ================= */
+
+/* Project section background */
+body.dark .portfolio {
+    background-color: #121212;
+}
+
+/* Make ALL text white inside project section */
+body.dark .portfolio,
+body.dark .portfolio h2,
+body.dark .portfolio h3,
+body.dark .portfolio h4,
+body.dark .portfolio p,
+body.dark .portfolio span,
+body.dark .portfolio a,
+body.dark .portfolio li {
+    color: #ffffff !important;
+}
+
+/* Project card background */
+body.dark .portfolio .portfolio-item-inner {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Paragraph text slightly soft */
+body.dark .portfolio .portfolio-content p {
+    color: #e0e0e0 !important;
+}
+
+/* Company name color */
+body.dark .portfolio .company {
+    color: #00d1b2 !important;
+}
+
+/* Links hover */
+body.dark .portfolio a:hover {
+    color: #00ffd5 !important;
+}
+
+
+
 
 /* contact*/
 

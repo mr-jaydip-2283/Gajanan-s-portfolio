@@ -1,6 +1,6 @@
 /*typing animation */
 var typed=new Typed(".typing",{
-    strings:["","Python Fullstack Developer","App Devlopment","Django Devloper","Database Developer"],
+    strings:["","UI Developer","Frontend Developer","Web Designer","Web Developer"],
     typeSpeed:100,
     BackSpeed:60,
     loop:true
